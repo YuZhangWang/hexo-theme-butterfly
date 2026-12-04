@@ -1,0 +1,30 @@
+{
+  "mode": "delay",
+  "earlyState": {
+    "bodyClass": "",
+    "bodyVisibility": "hidden",
+    "mainCssLoaded": false,
+    "navDisplay": "block",
+    "navHeight": 18,
+    "htmlClass": "btf-first-paint"
+  },
+  "readyState": {
+    "bodyClass": "",
+    "bodyVisibility": "visible",
+    "mainCssLoaded": true,
+    "navDisplay": "flex",
+    "navHeight": 60,
+    "htmlClass": ""
+  },
+  "browserMessages": [
+    {
+      "type": "http",
+      "status": 404,
+      "text": "http://127.0.0.1:4024/img/favicon.png"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}

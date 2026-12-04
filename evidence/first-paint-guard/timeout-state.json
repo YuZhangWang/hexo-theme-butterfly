@@ -1,0 +1,29 @@
+{
+  "mode": "timeout",
+  "earlyState": {
+    "bodyClass": null,
+    "bodyVisibility": null,
+    "mainCssLoaded": false,
+    "navDisplay": null,
+    "navHeight": null,
+    "htmlClass": "btf-first-paint"
+  },
+  "readyState": {
+    "bodyClass": "",
+    "bodyVisibility": "visible",
+    "mainCssLoaded": true,
+    "navDisplay": "block",
+    "navHeight": 18,
+    "htmlClass": ""
+  },
+  "browserMessages": [
+    {
+      "type": "error",
+      "text": "Failed to load resource: net::ERR_FAILED"
+    },
+    {
+      "type": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    }
+  ]
+}
