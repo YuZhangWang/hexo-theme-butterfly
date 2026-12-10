@@ -455,9 +455,8 @@ module.exports = {
     source: 1,
     pace_css_url: null
   },
-  first_paint_guard: {
-    enable: true,
-    timeout: 3000
+  first_paint_fallback: {
+    enable: false
   },
   enter_transitions: true,
   display_mode: 'light',

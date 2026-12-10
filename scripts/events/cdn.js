@@ -6,6 +6,7 @@
 'use strict'
 
 const { version } = require('../../package.json')
+const { buildCriticalCssFallbacks } = require('../common/firstPaintFallback')
 const path = require('path')
 
 // Cache plugins.yml to avoid re-rendering on every generate
@@ -95,9 +96,17 @@ hexo.extend.filter.register('before_generate', () => {
     return obj
   }
 
-  themeConfig.asset = Object.assign(
+  const asset = Object.assign(
     createCDNLink(internalSrc, CDN.internal_provider, 'internal'),
     createCDNLink(thirdPartySrc, CDN.third_party_provider),
     deleteNullValue(CDN.option)
   )
+  const localMainCss = 'css/index.css' + (CDN.version ? `?v=${version}` : '')
+  const fontAwesomeFallback = createCDNLink({ fontawesome: thirdPartySrc.fontawesome }, 'unpkg').fontawesome
+
+  asset.critical_css_fallback = buildCriticalCssFallbacks(asset, {
+    mainCss: localMainCss,
+    fontAwesome: fontAwesomeFallback
+  })
+  themeConfig.asset = asset
 })
