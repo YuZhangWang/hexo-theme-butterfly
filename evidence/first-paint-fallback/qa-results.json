@@ -1,0 +1,152 @@
+{
+  "stockSlow": {
+    "early": {
+      "href": "http://127.0.0.1:4173/slow-theme.css",
+      "fontAwesomeHref": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css",
+      "bodyExists": true,
+      "bodyVisibility": "visible",
+      "htmlBackground": "rgba(0, 0, 0, 0)",
+      "navDisplay": "flex",
+      "content": "First Paint QA\nFirst Paint QA\nFirst Paint QA\nCreated2026-12-10\nThis page verifies the first-paint fallback behavior.\nQA\n",
+      "paints": [
+        {
+          "name": "first-paint",
+          "startTime": 1640
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 1640
+        }
+      ]
+    },
+    "ready": {
+      "href": "http://127.0.0.1:4173/slow-theme.css",
+      "fontAwesomeHref": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css",
+      "bodyExists": true,
+      "bodyVisibility": "visible",
+      "htmlBackground": "rgba(0, 0, 0, 0)",
+      "navDisplay": "flex",
+      "content": "First Paint QA\nFirst Paint QA\nFirst Paint QA\nCreated2026-12-10\nThis page verifies the first-paint fallback behavior.\nQA\n",
+      "paints": [
+        {
+          "name": "first-paint",
+          "startTime": 1640
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 1640
+        }
+      ]
+    },
+    "consoleMessages": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "enabledSlow": {
+    "early": {
+      "href": "http://127.0.0.1:4174/slow-theme.css",
+      "fontAwesomeHref": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css",
+      "bodyExists": true,
+      "bodyVisibility": "visible",
+      "htmlBackground": "rgb(14, 14, 14)",
+      "navDisplay": "flex",
+      "content": "First Paint QA\nFirst Paint QA\nFirst Paint QA\nCreated2026-12-10\nThis page verifies the first-paint fallback behavior.\nQA\n",
+      "paints": [
+        {
+          "name": "first-paint",
+          "startTime": 1580
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 1580
+        }
+      ]
+    },
+    "ready": {
+      "href": "http://127.0.0.1:4174/slow-theme.css",
+      "fontAwesomeHref": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css",
+      "bodyExists": true,
+      "bodyVisibility": "visible",
+      "htmlBackground": "rgb(14, 14, 14)",
+      "navDisplay": "flex",
+      "content": "First Paint QA\nFirst Paint QA\nFirst Paint QA\nCreated2026-12-10\nThis page verifies the first-paint fallback behavior.\nQA\n",
+      "paints": [
+        {
+          "name": "first-paint",
+          "startTime": 1580
+        },
+        {
+          "name": "first-contentful-paint",
+          "startTime": 1580
+        }
+      ]
+    },
+    "consoleMessages": [
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "cssFallback": {
+    "href": "http://127.0.0.1:4175/css/index.css?v=5.7.3",
+    "fontAwesomeHref": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css",
+    "bodyExists": true,
+    "bodyVisibility": "visible",
+    "htmlBackground": "rgb(255, 255, 255)",
+    "navDisplay": "flex",
+    "content": "First Paint QA\nFirst Paint QA\nFirst Paint QA\nCreated2026-12-10\nThis page verifies the first-paint fallback behavior.\nQA\n",
+    "paints": []
+  },
+  "mobileFallback": {
+    "href": "http://127.0.0.1:4175/css/index.css?v=5.7.3",
+    "fontAwesomeHref": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css",
+    "bodyExists": true,
+    "bodyVisibility": "visible",
+    "htmlBackground": "rgb(255, 255, 255)",
+    "navDisplay": "flex",
+    "content": "First Paint QA\nFirst Paint QA\nFirst Paint QA\nCreated2026-12-10\nThis page verifies the first-paint fallback behavior.\nQA\n",
+    "paints": []
+  },
+  "fontAwesomeFallback": {
+    "href": "http://127.0.0.1:4176/css/index.css?v=5.7.3",
+    "fontAwesomeHref": "https://unpkg.com/@fortawesome/fontawesome-free@7.3.1/css/all.min.css",
+    "bodyExists": true,
+    "bodyVisibility": "visible",
+    "htmlBackground": "rgb(255, 255, 255)",
+    "navDisplay": "flex",
+    "content": "First Paint QA\nFirst Paint QA\nFirst Paint QA\nCreated2026-12-10\nThis page verifies the first-paint fallback behavior.\nQA\n",
+    "paints": []
+  },
+  "cspBlockedInlineHandler": {
+    "href": "http://127.0.0.1:4177/broken-theme.css",
+    "fontAwesomeHref": "https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.3.1/css/all.min.css",
+    "bodyExists": true,
+    "bodyVisibility": "visible",
+    "htmlBackground": "rgb(255, 255, 255)",
+    "navDisplay": "block",
+    "content": "First Paint QA\nFirst Paint QA\nFirst Paint QA\nCreated2026-12-10\nThis page verifies the first-paint fallback behavior.\nQA\n",
+    "paints": [],
+    "consoleMessages": [
+      "Executing inline event handler violates the following Content Security Policy directive 'script-src 'none''. Either the 'unsafe-inline' keyword, a hash ('sha256-...'), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to event handlers, style attributes and javascript: navigations unless the 'unsafe-hashes' keyword is present. The action has been blocked.",
+      "Executing inline event handler violates the following Content Security Policy directive 'script-src 'none''. Either the 'unsafe-inline' keyword, a hash ('sha256-...'), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to event handlers, style attributes and javascript: navigations unless the 'unsafe-hashes' keyword is present. The action has been blocked.",
+      "Executing inline script violates the following Content Security Policy directive 'script-src 'none''. Either the 'unsafe-inline' keyword, a hash ('sha256-YjVDs9XJzvDNN4DkVgqqNgKUNNtFC/Kn+VTQm1jCeB4='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked.",
+      "Executing inline script violates the following Content Security Policy directive 'script-src 'none''. Either the 'unsafe-inline' keyword, a hash ('sha256-ZM8nWXRb/eoIw6LTdnaGOP4MGJcoAxt8MMSWkGZzhXk='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked.",
+      "Executing inline script violates the following Content Security Policy directive 'script-src 'none''. Either the 'unsafe-inline' keyword, a hash ('sha256-iM9/PyJJohK73ttHN5F8QK6B5ziB5nggFD6QvvFry5g='), or a nonce ('nonce-...') is required to enable inline execution. The action has been blocked.",
+      "Executing inline event handler violates the following Content Security Policy directive 'script-src 'none''. Either the 'unsafe-inline' keyword, a hash ('sha256-...'), or a nonce ('nonce-...') is required to enable inline execution. Note that hashes do not apply to event handlers, style attributes and javascript: navigations unless the 'unsafe-hashes' keyword is present. The action has been blocked.",
+      "Loading the script 'http://127.0.0.1:4177/js/utils.js?v=5.7.3' violates the following Content Security Policy directive: \"script-src 'none'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "Loading the script 'http://127.0.0.1:4177/js/main.js?v=5.7.3' violates the following Content Security Policy directive: \"script-src 'none'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+      "Loading the script 'http://busuanzi.ibruce.info/busuanzi/2.3/busuanzi.pure.mini.js' violates the following Content Security Policy directive: \"script-src 'none'\". Note that 'script-src-elem' was not explicitly set, so 'script-src' is used as a fallback. The action has been blocked.",
+      "Failed to load resource: the server responded with a status of 404 (Not Found)"
+    ]
+  },
+  "assertions": {
+    "stockHasNoFallbackStyle": true,
+    "enabledPaintsDarkRoot": true,
+    "enabledKeepsBodyVisible": true,
+    "mainCssRetriedLocally": true,
+    "mainCssAppliedAfterRetry": true,
+    "fontAwesomeRetriedFromUnpkg": true,
+    "cspLeavesPageVisible": true,
+    "cspPreventsBlindRetryFailure": true
+  },
+  "errors": []
+}
